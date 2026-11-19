@@ -1,4 +1,4 @@
-import { TodoEntry } from "./TodoEntry.js";
+import TodoEntry from "./TodoEntry.js";
 
 const addButton: HTMLButtonElement|null = document.querySelector('#todoAddButton');
 const inputTextField: HTMLInputElement|null = document.querySelector('#todoInputField');

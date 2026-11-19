@@ -1,4 +1,4 @@
-export class TodoEntry {
+class TodoEntry {
     id: number;
     title: string;
     description?: string;
@@ -12,9 +12,12 @@ export class TodoEntry {
     render() {
         return `
         <div class="card card-body mt-1 shadow">
-           <h3>Tytuł: ${this.title}</h3>
-           <p>Id: ${this.id}</p>
+           <h3 class="h3">Tytuł: ${this.title}</h3>
+           <p class="small">Id: ${this.id}</p>
+           <button class="btn btn-dange">Delete</button>
         </div>
         `
     }
 }
+
+export default TodoEntry;
